@@ -3,7 +3,7 @@
 
 ¿A qué sección de esta wiki deseas acceder?
 
-### Objetivos y criterios de éxito:
+[### Objetivos y criterios de éxito](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)
 
 ### Actores relevantes y Diagrama de contexto:
 * Actores:
