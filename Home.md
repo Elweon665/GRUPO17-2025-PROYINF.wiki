@@ -6,13 +6,13 @@
 ### Objetivos y criterios de éxito:
 
 ### Actores relevantes y Diagrama de contexto:
-- Actores:
-    * - Bibliotecario
-    * - Solicitante del boletín
-    * - Lector
-    * - Mantenedores de la API/IA
-    * - Administrador de la página
-    * - Encargados del control de calidad
+* Actores:
+    * Bibliotecario
+    * Solicitante del boletín
+    * Lector
+    * Mantenedores de la API/IA
+    * Administrador de la página
+    * Encargados del control de calidad
 
 ### Modelo de dominio:
 
