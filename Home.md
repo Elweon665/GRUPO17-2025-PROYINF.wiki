@@ -6,7 +6,7 @@
 ### Objetivos y criterios de éxito:
 
 ### Actores relevantes y Diagrama de contexto:
-* - Actores:
+- Actores:
 * - Bibliotecario
 * - Solicitante del boletín
 * - Lector
