@@ -15,4 +15,4 @@
     * Encargados del control de calidad
 * [Diagrama de contexto](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Diagrama-de-contexto)
 
-### Modelo de dominio:
+### [Modelo de dominio](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Modelo-de-dominio)
