@@ -13,5 +13,6 @@
     * Mantenedores de la API/IA
     * Administrador de la página
     * Encargados del control de calidad
+* [Diagrama de contexto](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Diagrama-de-contexto)
 
 ### Modelo de dominio:
