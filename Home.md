@@ -15,6 +15,3 @@
     * Encargados del control de calidad
 
 ### Modelo de dominio:
-
-
-Objetivos y criterios del éxito: 
