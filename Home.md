@@ -7,12 +7,12 @@
 
 ### Actores relevantes y Diagrama de contexto:
 * - Actores:
-> * - Bibliotecario
-> * - Solicitante del boletín
-> * - Lector
-> * - Mantenedores de la API/IA
-> * - Administrador de la página
-> * - Encargados del control de calidad
+* - Bibliotecario
+* - Solicitante del boletín
+* - Lector
+* - Mantenedores de la API/IA
+* - Administrador de la página
+* - Encargados del control de calidad
 
 ### Modelo de dominio:
 
