@@ -1,3 +1,5 @@
+## [Volver](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki)
+
 # Objetivos:
 Uno de los objetivos de este proyecto consiste en crear una página la cual sea capaz de crear o apoyar la creación de boletines que tengan que ver con los avances tecnológicos de la industria agrícola, de forma que pueda facilitar tanto el acceso a la información, como a la divulgación de la misma. Además de acelerar la creación de los boletines mediante herramientas apoyadas por la IA.
 
