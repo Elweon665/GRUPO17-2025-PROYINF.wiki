@@ -1,5 +1,4 @@
-# Bienvenido
-## a la wiki de… Los Sacos del 7
+# Bienvenido a la wiki de… **Los Sacos del 7**
 
 ¿A qué sección de esta wiki deseas acceder?
 
