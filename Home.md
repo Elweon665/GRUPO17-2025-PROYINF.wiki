@@ -1,5 +1,7 @@
 # Bienvenido a la wiki de… **Los Sacos del 7**
 
+Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 UTFSM. Se presentan secciones relevantes para la compresión y desarrollo del proyecto semestral. 
+
 ¿A qué sección de esta wiki deseas acceder?
 
 ### [Objetivos y criterios de éxito](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)
