@@ -8,5 +8,8 @@ El producto tiene el objetivo de brindar información seleccionada y analizar so
 Logrando como meta final optimizar y acelerar los tiempos de recopilación y publicación de los boletines de la empresa de varios meses a solo unas pocas semanas.
 
 # Criterios de éxito:
-Para lograr cumplir los objetivos y considerar el proyecto como exitoso, se tiene que conseguir cumplir las siguientes metas:
-* asd
+Para lograr cumplir los objetivos y considerar el proyecto como exitoso, se tiene que conseguir cumplir los siguientes requerimientos:
+* Una IA que pueda realizar _web scraping_ para recopilar y categorizar información de fuentes confiables.
+* Un algoritmo/IA que, para dados temas seleccionados, crear un boletín con una estructura estandarizada por la empresa.
+* Una página web que sirve como interfaz para interactuar con la IA y solicitar la creación de los boletines.
+* Una página web que se permiten publicar los boletines creados para el usuario final.
