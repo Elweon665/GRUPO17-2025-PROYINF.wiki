@@ -8,3 +8,5 @@ El producto tiene el objetivo de brindar información seleccionada y analizar so
 Logrando como meta final optimizar y acelerar los tiempos de recopilación y publicación de los boletines de la empresa de varios meses a solo unas pocas semanas.
 
 # Criterios de éxito:
+Para lograr cumplir los objetivos y considerar el proyecto como exitoso, se tiene que conseguir cumplir las siguientes metas:
+* asd
