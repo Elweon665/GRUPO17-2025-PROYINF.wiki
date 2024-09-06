@@ -1,4 +1,4 @@
-# Bienvenido a la wiki de… **Los Sacos del 7**
+# Bienvenido a la wiki del Grupo 07
 
 Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 UTFSM. Se presentan secciones relevantes para la compresión y desarrollo del proyecto semestral. 
 
