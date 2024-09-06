@@ -1,7 +1,7 @@
 ## [Volver](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki)
 
 # Objetivos:
-El objetivo principal de este proyecto consiste en una página web que se encargue en la creación y publicación automática de los boletines  _Vigilancia e inteligencia en Innovación_ de la empresa FIA. 
+El objetivo principal de este proyecto consiste en la creación de una página web que se encargue en la creación y publicación automática de los boletines  _Vigilancia e inteligencia en Innovación_ de la empresa FIA. 
 
 El producto tiene el objetivo de brindar información seleccionada y analizar sobre temas específicos en materia de tecnologías, patentes, proyectos, ciencias, mercados, tendencias u otras áreas de relevancia en el mundo agropecuaria, de interés para los lineamientos ministeriales y de la empresa FIA.
 
