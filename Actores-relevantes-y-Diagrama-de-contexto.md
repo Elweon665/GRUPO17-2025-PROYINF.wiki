@@ -7,4 +7,5 @@
 - Unidad de Desarrollo Territorial
 
 # Diagrama de Contexto
-![image](https://github.com/user-attachments/assets/ca46b6c9-4203-410c-8e67-d73f25c11170)
+![image](https://github.com/user-attachments/assets/645c2503-0ca8-4226-b311-a64b07e0ff5f)
+
