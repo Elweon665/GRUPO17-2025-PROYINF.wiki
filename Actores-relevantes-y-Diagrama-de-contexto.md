@@ -1,7 +1,7 @@
 # Actores
 - Unidad de Información
 - Profesionales de los Servicios del Minagri y Ministerio
-- Lector
+- Lectores
 - Colaboradores U3I
 - Ejecutivos de Innovación UPP
 - Unidad de Desarrollo Territorial
