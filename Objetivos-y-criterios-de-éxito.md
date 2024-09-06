@@ -1,5 +1,3 @@
-## [Volver](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki)
-
 # Objetivos:
 El objetivo principal de este proyecto consiste en la creación de una página web que se encargue en la creación y publicación automática de los boletines  _Vigilancia e inteligencia en Innovación_ de la empresa FIA. 
 
