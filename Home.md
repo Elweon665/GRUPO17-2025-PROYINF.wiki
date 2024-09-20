@@ -9,3 +9,5 @@ Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 UTFSM. Se
 ### [Actores relevantes y Diagrama de contexto](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 
 ### [Modelo de dominio](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Modelo-de-dominio)
+
+### [Diagramas de secuencia](https://github.com/Elweon665/GRUPO07-2024-PROYINF/wiki/Diagramas-de-secuencia)
