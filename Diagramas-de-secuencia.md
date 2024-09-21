@@ -8,4 +8,4 @@
 
 ## Diagrama de secuencia de HU003
 
-**Imagen**
+![image](https://github.com/user-attachments/assets/834642d1-4602-41ec-80f6-af2537379fc7)
