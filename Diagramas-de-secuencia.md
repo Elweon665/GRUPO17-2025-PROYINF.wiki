@@ -4,7 +4,7 @@
 
 ## Diagrama de secuencia de HU002
 
-**Imagen**
+![Captura de pantalla 2024-09-21 180836](https://github.com/user-attachments/assets/40d639ce-17e1-4f86-8aaf-cd3ac41c9f3d)
 
 ## Diagrama de secuencia de HU003
 
