@@ -7,6 +7,6 @@ Logrando como meta final optimizar y acelerar los tiempos de recopilación y pub
 
 # Criterios de éxito:
 Para lograr cumplir los objetivos y considerar el proyecto como exitoso, se tiene que conseguir cumplir los siguientes requerimientos:
-* La aplicación cree los boletines usando una IA y parámetros que filtren y categorice las fuentes de acuerdo a la estructura estandarizada por la empresa.
+* La aplicación cree los boletines usando una IA de acuerdo a la estructura estandarizada por la empresa usando fuentes externas.
 * La aplicación tenga una interfaz web que permita interactuar con la IA e ingresar una solicitud de creación de los boletines de algún tema.
 * La aplicación permita la publicación de los boletines creados para el usuario final.
