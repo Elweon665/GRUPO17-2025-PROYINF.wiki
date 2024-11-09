@@ -17,37 +17,31 @@ Mientras que las salidas van a ser:
 
 <h2>URI</h2>
 
-La URI para poder interactuar con la API va a estar dado (En teoria) por:
-Listar recursos:
-/api/resource/
+La URI para poder interactuar con la API va a estar dado por:
+Consultar Webscrap:
+/scrap/
+/scrap/news?
 
-Obtener recursos especificos
-/api/resource/{id}
+Manejar usuarios/autenticacion
+/login/
+/register/
+/logout/
 
-Crear recurso:
-/api/recurso
-
-Actualizar recurso:
-/api/recurso/{id}
-
-Eliminar un recurso:
-/api/recurso/{id}
+Generar boletin:
+/tags/
 
 <h2>Verbos a usar</h2>
-Listar recursos:
+Consultar Webscrap:
+GET
 GET
 
-Obtener recursos específicos
-GET
-
-Crear recurso:
+Manejar Usuarios:
 POST
+POST
+POST/DELETE
 
-Actualizar recurso:
-PUT
-
-Eliminar un recurso:
-DELETE
+Generar boletin:
+POST
 
 <h2>Códigos de respuesta</h2>
 Listar recursos:
