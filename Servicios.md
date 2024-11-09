@@ -32,15 +32,21 @@ Generar boletin:
 
 <h2>Verbos a usar</h2>
 Consultar Webscrap:
+
 GET
+
 GET
 
 Manejar Usuarios:
+
 POST
+
 POST
+
 POST/DELETE
 
 Generar boletin:
+
 POST
 
 <h2>Códigos de respuesta</h2>
