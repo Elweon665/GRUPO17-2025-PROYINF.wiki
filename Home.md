@@ -14,4 +14,4 @@ Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 UTFSM. Se
 
 ### [Servicios](https://github.com/Elweon665/GRUPO07-2024-PROYINF/wiki/Servicios)
 
-### [Resultados finales] 
+### [Resultados finales](https://github.com/Elweon665/GRUPO07-2024-PROYINF/wiki/Resultados-finales) 
