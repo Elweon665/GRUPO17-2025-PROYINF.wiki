@@ -23,3 +23,6 @@ Los puntos principales de aquello son los siguientes:
 ### Sistema de registro para evitar que cualquiera haga cambios importantes en la pagina
 ### Organizacion y trabajo del equipo al dividir las tareas
 
+## Puntos que influyeron en que no fuera exitoso
+Lo principal afecto negativamente nuestro progreso es que no tenemos conocimientos concretos de creación o implementación de IAs, solo hemos estado como usuarios de estas, por lo cual no pudimos implementar satisfactoriamente el núcleo de la funcionalidad principal planteado.
+
