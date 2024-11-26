@@ -25,9 +25,12 @@ Consultar Webscrap:
 
 /scrap/news?
 
-Manejar usuarios/autenticacion
+Manejar usuarios/autenticacion:
+
 /login/
+
 /register/
+
 /logout/
 
 Generar boletin:
