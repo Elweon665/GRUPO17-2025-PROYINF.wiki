@@ -23,7 +23,7 @@ Consultar Webscrap:
 
 /scrap/
 
-/scrap/news?
+/scrap/news?page=<page_name>
 
 /scrap/?page=<page_name>
 
