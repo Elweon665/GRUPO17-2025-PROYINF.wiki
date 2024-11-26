@@ -18,8 +18,11 @@ Mientras que las salidas van a ser:
 <h2>URI</h2>
 
 La URI para poder interactuar con la API va a estar dado por:
+
 Consultar Webscrap:
+
 /scrap/
+
 /scrap/news?
 
 Manejar usuarios/autenticacion
