@@ -25,6 +25,8 @@ Consultar Webscrap:
 
 /scrap/news?
 
+/scrap/?page=<page_name>
+
 Manejar usuarios/autenticacion:
 
 /login/
@@ -39,6 +41,8 @@ Generar boletin:
 
 <h2>Verbos a usar</h2>
 Consultar Webscrap:
+
+GET
 
 GET
 
