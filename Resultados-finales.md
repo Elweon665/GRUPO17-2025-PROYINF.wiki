@@ -1,3 +1,5 @@
+
+
 ## Aspectos que lograron ser trabajados
 
 Dichos aspectos están relacionadas a las Historias de usuario propuestas previamente, y fueron trabajadas de la siguiente forma:
@@ -9,7 +11,7 @@ También se logro implementar parcialmente la generación de boletines(HU002), a
 Se logró implementar el sistema de inicio de sesión, pues, para que un miembro importante de la FIA encargado de las tareas pre-dispuestas relacionadas al ámbito de este proyecto pueda realizar cambios importantes, este se debe identificar como tal, de esta forma, se evita que cualquier persona pueda realizar dichos cambios, protegiendo de cierta forma el contenido de la pagina.
 
 ## Asociaciones (Matriz de trazabilidad)
-![Captura de pantalla de 2024-11-24 17-41-30](https://github.com/user-attachments/assets/4e7c998a-5c12-48a8-ab03-71df84faf513)
+![Captura](https://github.com/user-attachments/assets/672da52f-9f34-4b31-b5e6-2414a3b81043)
 
 ## ¿El proyecto fue un éxito?
 El objetivo principal del proyecto fue el poder implementar un sistema de generación de boletines con apoyo de la IA, apoyado de otras técnicas u parámetros para personalizar el contenido de los boletines, además de ofrecer herramientas de verificación de información, con lo anterior, y lo mencionado en los puntos anteriores, podemos decir que el proyecto no fue un éxito del todo pero si hubo un considerable progreso hacia ello, dado a que hemos podido cumplir parte de los objetivos principales propuestos, además de crear un sistema sencillo de utilizar el cual no requiere de mayor conocimiento con las herramientas con las que se trabajaron.
