@@ -1,6 +1,6 @@
-# Bienvenido a la wiki del Grupo 07
+# Bienvenido a la wiki del Grupo 17
 
-Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 UTFSM. Se presentan secciones relevantes para la compresión y desarrollo del proyecto semestral. 
+Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 / Ingeniería de Software 2025-1 UTFSM. Se presentan secciones relevantes para la compresión y desarrollo del proyecto semestral. 
 
 ¿A qué sección de esta wiki deseas acceder?
 
