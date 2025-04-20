@@ -21,3 +21,9 @@
 
 * Team
 ![imagen](https://github.com/user-attachments/assets/421f5a15-69bb-4261-8cdd-1957410be32a)
+
+## Alphas Considerados Prioritarios:
+* Requerimientos: Consideramos esta alpha importante, porque como grupo buscamos un objetivo realista. Puesto a que, según lo solicitado en el proyecto, carecemos de conocimientos para crear una IA totalmente funcional. Sin embargo, podemos tomar medidas concretas para implementar algo más sencillo y que se alinee a lo que quiera el cliente. Dado que nuestros conocimientos respecto a la IA son limitados 
+
+* Sistema de software: Podemos tomar la medida de comenzar a definir de forma más concreta la arquitectura de nuestro proyecto, el hardware en donde va a correr junto con las tecnologías de apoyo, además de los riesgos a los que nos podríamos enfrentar.
+Puesto a que consideramos que es necesario tener una visión clara de qué sistema se ajusta a los requerimientos actualizados y las capacidades que tiene para así planificar el trabajo de mejor manera, pudiendo así progresar en los otros alphas.
