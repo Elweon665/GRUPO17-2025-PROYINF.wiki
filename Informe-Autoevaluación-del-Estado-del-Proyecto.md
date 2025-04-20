@@ -1,7 +1,9 @@
 # Autoevaluación de los Estados Alphas (SEMAT)
 * Stakeholders
 ![imagen](https://github.com/user-attachments/assets/dea6da24-94a6-468b-8963-11abed0e65b9)
-Justificación: La poca comunicación con el stakeholder obstaculiza la toma de decisiones que puedan permitirnos desarrollar un software que sea más acorde a las necesidades del cliente.
+Justificación: 
+Se observa que se tiene claro que la empresa FIA es el principal interesado del proyecto. Se tiene un acuerdo entre el Stakeholder y nosotros para el desarrollo del proyecto bajo un tiempo dado por este semestre académico. El trato de nuestra forma de trabajo es aceptado por medio de los profesores.
+Sin embargo, la poca comunicación con el stakeholder obstaculiza la toma de decisiones que puedan permitirnos desarrollar un software que sea más acorde a las necesidades del cliente. No se tiene una forma de obtener _feedback_ en alguna frecuencia durante el semestre.
 
 * Opportunity
 ![imagen](https://github.com/user-attachments/assets/ef0bd8ea-310a-4543-8707-2a52e5a1fb76)
@@ -10,7 +12,7 @@ Justificación: Hasta el momento no hay otro stakeholder interesado en el proyec
 
 * Software System
 ![imagen](https://github.com/user-attachments/assets/f8d758ce-36eb-461e-b518-355f614ff42f)
-Justificación: No se ha definido bajo qué Hardware se va a ejecutar ni el criterio de arquitectura utilizado, por lo que no podemos decir que la arquitectura haya sido seleccionada. 
+Justificación: No se ha definido bajo qué Hardware se va a ejecutar ni el criterio de arquitectura utilizado, por lo que no podemos decir que la arquitectura haya sido seleccionada. Sin embargo, sí se tiene identificado algunas tecnologías a usar, que son el caso del Framework Django y algunas librerías de Python para web-scraping. Como también se tiene definido cuáles actores accederán al sistema final.
 
 
 * Requirements
