@@ -5,6 +5,8 @@ El producto tiene el objetivo de brindar información seleccionada y analizar so
 
 Logrando como meta final optimizar y acelerar los tiempos de recopilación y publicación de los boletines de la empresa de varios meses a solo unas pocas semanas.
 
+_Actualización INGESOFT_: El objetivo general sigue siendo el mismo, la diferencia esta en que nos vamos a limitar en la creación de los boletines según ciertos parámetros proporcionados por el usuario y no por "generación espontanea" como se podría dar a entender en el primer enunciado.
+
 # Criterios de éxito:
 Para lograr cumplir los objetivos y considerar el proyecto como exitoso, se tiene que conseguir cumplir los siguientes requerimientos:
 * La aplicación cree los boletines usando una IA de acuerdo a la estructura estandarizada por la empresa usando fuentes externas.
