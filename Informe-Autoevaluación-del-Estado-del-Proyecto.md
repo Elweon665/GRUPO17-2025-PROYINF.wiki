@@ -7,32 +7,39 @@ Sin embargo, la poca comunicación con el stakeholder obstaculiza la toma de dec
 
 * Opportunity
 ![imagen](https://github.com/user-attachments/assets/ef0bd8ea-310a-4543-8707-2a52e5a1fb76)
-Justificación: Hasta el momento no hay otro stakeholder interesado en el proyecto, por lo que este apartado se encuentra limitado, se requeriría buscar a otros interesados en tal caso.
+Justificación: 
+Hasta el momento no hay otro stakeholder interesado en el proyecto, por lo que este apartado se encuentra limitado, se requeriría buscar a otros interesados en tal caso.
 
 
 * Software System
 ![imagen](https://github.com/user-attachments/assets/f8d758ce-36eb-461e-b518-355f614ff42f)
-Justificación: No se ha definido bajo qué Hardware se va a ejecutar ni el criterio de arquitectura utilizado, por lo que no podemos decir que la arquitectura haya sido seleccionada. Sin embargo, sí se tiene identificado algunas tecnologías a usar, que son el caso del Framework Django y algunas librerías de Python para web-scraping. Como también se tiene definido cuáles actores accederán al sistema final.
+Justificación:
+No se ha definido bajo qué Hardware se va a ejecutar ni el criterio de arquitectura utilizado, por lo que no podemos decir que la arquitectura haya sido seleccionada. Sin embargo, sí se tiene identificado algunas tecnologías a usar, que son el caso del Framework Django y algunas librerías de Python para web-scraping. Como también se tiene definido cuáles actores accederán al sistema final.
 
 
 * Requirements
 ![imagen](https://github.com/user-attachments/assets/defb84f2-e370-4470-ac43-3b086f59c6e9)
-Justificación: No podemos decir que el equipo entiende y está de acuerdo con lo que se debería entregar, dado que no sabemos cómo implementar la IA de la forma en la que el cliente lo solicita como tal, por lo que se deberían buscar alternativas.
+Justificación:
+Se han identificado a los usuarios y los interesados del proyecto. Se definieron las condiciones de propósitos, como también los requerimientos ordenaos por prioridad.
+No podemos decir que el equipo entiende y está de acuerdo con lo que se debería entregar, dado que no sabemos cómo implementar la IA basada en LLM de la forma en la que el cliente lo solicita como tal, por lo que se deberían buscar alternativas.
 
 
 * Work
 ![imagen](https://github.com/user-attachments/assets/c3ed267b-ff0d-4aa5-95ec-e2a024ba790d)
-Justificación: No tenemos un funding concreto por parte del cliente, por lo que bajo el criterio de SEMAT, no se podría considerar inicializado a pesar de que (irónicamente) lo está por la simple existencia de una página visualizable disponible en el repositorio.
+Justificación:
+No se tiene una información de algún _funding_ por parte del stakeholder, por lo que no se puede considerar cumplido bajo los criterios SEMAT.
 
 
 * Way of Working
 ![imagen](https://github.com/user-attachments/assets/558a58fe-4205-4622-8697-3eed68948c60)
-Justificación: Dado a la poca comunicación con el cliente, no podemos confirmar que el mismo esté de acuerdo con los principios del equipo, no tampoco la aprobación de las herramientas, y hasta el momento no se ha encontrado una forma de comunicarse de forma más activa con el cliente para poder cumplir con dichos puntos.
+Justificación:
+Dado a la poca comunicación con el cliente, no se puede confirmar que el mismo esté de acuerdo con los principios del equipo, no tampoco la aprobación de las herramientas, y hasta el momento no se ha encontrado una forma de comunicarse de forma más activa con el cliente para poder cumplir con dichos puntos. Si el equipo ha aceptado los principios como también se combrende cual es el contexto operacional del proyecto.
 
 
 * Team
 ![imagen](https://github.com/user-attachments/assets/421f5a15-69bb-4261-8cdd-1957410be32a)
-Justificación: Bajo el criterio SEMAT, carecemos de reglas de gobernanza y de un modelo de liderazgo definido, por lo que faltaría por definirlo a pesar de cumplir con algunas cosas de los niveles siguientes.
+Justificación:
+Bajo el criterio SEMAT, si se ha definido cuál es la misión y compromiso de equipo. También se definieron que no puede haber mecanismo de crecimiento, dado por las restricciones definidas por el curso. Pero se carece de reglas de gobernanza y de un modelo de liderazgo definido. Por lo que faltaría definir un modelo y un líder del equipo para lograr avanzar en los requerimientos de equipo.
 
 
 ## Alphas Considerados Prioritarios:
