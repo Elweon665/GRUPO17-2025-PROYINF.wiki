@@ -11,6 +11,7 @@ _Actualización INGESOFT_: Por ahora no hemos identificado ningún cambio import
 ![image](https://github.com/user-attachments/assets/645c2503-0ca8-4226-b311-a64b07e0ff5f)
 _Actualización INGESOFT_: Este es el nuevo diagrama de contexto, consideramos algunos cambios en las interacciones puesto a que ahora los profesionales tienen la atribución de monitorear la pagina junto con el hecho de que deben revisar los datos históricos con tal de revisar algún cambio. La unidad de ejecutivos ahora recibe, revisa y entrega los resúmenes generados por la pagina dado el nuevo enfoque de boletines que la pagina va a entregar respecto a la propuesta antigua.
 
-![Captura de pantalla de 2025-04-19 22-07-45](https://github.com/user-attachments/assets/e17fddf1-25f5-4f46-ae21-56d2213285b6)
+![Captura de pantalla de 2025-04-19 22-13-45](https://github.com/user-attachments/assets/db515ef6-1693-4c30-a81a-d1ca31b01586)
+
 
 
