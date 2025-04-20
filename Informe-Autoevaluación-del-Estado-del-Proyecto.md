@@ -83,7 +83,7 @@ Descripción y objetivo afectado: La forma de trabajo es por separado, cada miem
 
 > Probabilidad de ocurrencia: Bajo
 
-> Medidas de mitigación: Comunicarse de forma general con el grupo los avances de cada uno, la forma en la que se realizó, y poder tener las herramientas generales a mano (Si mencionar que se debe aprender a utilizarlos) y sobre todo una documentación general del proyecto, de forma que no sea difícil retomar el trabajo de un compañero que no está presente.
+> Medidas de mitigación: Cada miembro deberían de comunicarce de manera abierta con el grupo los avances realizados. Informando la forma y herramientas utilizadas del trabajo. Registrando en una documentación del proyecto la forma de útilizar dicha herramienta. Logrando de que otro miembro del equipo pueda retomar de manera eficiente el trabajo.
 
 > Estado del riesgo: Activo y no mitigado
 
