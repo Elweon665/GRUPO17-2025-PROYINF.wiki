@@ -14,4 +14,6 @@ Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 / Ingenie
 
 ### [Servicios](https://github.com/Elweon665/GRUPO07-2024-PROYINF/wiki/Servicios)
 
-### [Resultados finales](https://github.com/Elweon665/GRUPO07-2024-PROYINF/wiki/Resultados-finales) 
+### [Resultados finales](https://github.com/Elweon665/GRUPO07-2024-PROYINF/wiki/Resultados-finales)
+
+### [Informe Autoevaluación](https://github.com/Elweon665/GRUPO17-2025-PROYINF.wiki.git)
