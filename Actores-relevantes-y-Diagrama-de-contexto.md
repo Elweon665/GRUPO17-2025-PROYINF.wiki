@@ -1,6 +1,6 @@
 # Actores
 - Unidad de Información (Bibliotecarias)
-- Profesionales de los Servicios del Minagri (Validadores)
+- Profesionales de los Servicios del Minagri y Ministerio.
 - Lectores
 - Colaboradores:
     - U3I
