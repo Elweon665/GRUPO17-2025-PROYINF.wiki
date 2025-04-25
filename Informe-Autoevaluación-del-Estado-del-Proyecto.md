@@ -111,4 +111,7 @@ Descripción y objetivo afectado: El cliente podría solicitar algún cambio pro
 > Estado del riesgo: No activo
 
 ## Priorización de Riesgos
-Los riesgos están priorizados de mayor riesgo a menor riesgo medido. Siendo una clasificación algún factor del impacto por la probabilidad de ocurrencia. 
+Los riesgos están priorizados de mayor riesgo a menor riesgo medido. Siendo una clasificación algún factor del impacto por la probabilidad de ocurrencia.
+1. 1A, IA Disfuncional.
+2. 2A, Generación sin Sentido por IA.
+3. 1M, Descontrol con el sistema de Web Scraping. 
