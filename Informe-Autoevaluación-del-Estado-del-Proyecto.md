@@ -116,4 +116,4 @@ Los riesgos están priorizados de mayor riesgo a menor riesgo medido. Siendo una
 2. 2A, Generación sin Sentido por IA.
 3. 1M, Descontrol con el sistema de Web Scraping.
 4. 2M, Formas de Trabajo.
-4. 1B, Cambios de último minutos por el cliente.
+4. 1B, Cambios de último minuto por el cliente.
