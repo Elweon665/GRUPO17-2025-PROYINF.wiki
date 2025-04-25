@@ -58,7 +58,7 @@ Puesto a que consideramos que es necesario tener una visión clara de qué siste
 
 Descripción y objetivo afectado: Nosotros como equipo no tenemos el suficiente conocimiento para implementar la IA solicitada de forma eficiente, y probablemente no dispongamos tampoco del tiempo necesario para implementarlo de forma más avanzada, por lo que afectará al objetivo de implementar una IA que pueda generar artículos por sí mismo.
 
-> Impacto: Alto
+> Impacto: Muy Alto
 
 > Probabilidad de ocurrencia: Alto
 
@@ -109,3 +109,6 @@ Descripción y objetivo afectado: El cliente podría solicitar algún cambio pro
 > Medidas de mitigación: Conversar y comunicarse con el cliente con tal de llegar a un acuerdo de forma que no cambie en mayor medida el proyecto en curso.
 
 > Estado del riesgo: No activo
+
+## Priorización de Riesgos
+Los riesgos están priorizados de mayor riesgo a menor riesgo medido. Siendo una clasificación algún factor del impacto por la probabilidad de ocurrencia. 
