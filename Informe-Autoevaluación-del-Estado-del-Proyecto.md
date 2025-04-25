@@ -114,4 +114,6 @@ Descripción y objetivo afectado: El cliente podría solicitar algún cambio pro
 Los riesgos están priorizados de mayor riesgo a menor riesgo medido. Siendo una clasificación algún factor del impacto por la probabilidad de ocurrencia.
 1. 1A, IA Disfuncional.
 2. 2A, Generación sin Sentido por IA.
-3. 1M, Descontrol con el sistema de Web Scraping. 
+3. 1M, Descontrol con el sistema de Web Scraping.
+4. 2M, Formas de Trabajo.
+4. 1B, Cambios de último minutos por el cliente.
