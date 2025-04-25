@@ -54,8 +54,10 @@ Puesto a que consideramos que es necesario tener una visión clara de qué siste
 ## Identificación de Riesgos
 ### Alta Exposición:
 
-* IA disfuncional dado nuestros bajos conocimientos
+#### 1A. IA disfuncional dado nuestros bajos conocimientos
+
 Descripción y objetivo afectado: Nosotros como equipo no tenemos el suficiente conocimiento para implementar la IA solicitada de forma eficiente, y probablemente no dispongamos tampoco del tiempo necesario para implementarlo de forma más avanzada, por lo que afectará al objetivo de implementar una IA que pueda generar artículos por sí mismo.
+
 > Impacto: Alto
 
 > Probabilidad de ocurrencia: Alto
@@ -64,7 +66,7 @@ Descripción y objetivo afectado: Nosotros como equipo no tenemos el suficiente 
 
 > Estado del riesgo: Activo y no mitigado.
 
-* IA generando contenido sin sentido
+#### 2A. IA generando contenido sin sentido
 Descripción y objetivo afectado: Como los boletines generados son usados por unidades gubernamentales, es necesario que la información sea precisa, pero como se ha visto en las IA de LLM, muchas veces al no poder dar una respuesta satisfactoria genera contenido sin sentido para poder responder al prompt.
 > Impacto: Alto
 
@@ -76,7 +78,7 @@ Descripción y objetivo afectado: Como los boletines generados son usados por un
 
 ### Mediana exposición:
 
-* Posible descontrol con el sistema de Web Scraping
+#### 1M. Posible descontrol con el sistema de Web Scraping
 Descripción y objetivo afectado: El sistema de web scraping permite recopilar la información de diversas fuentes para realizar los informes, sin embargo, detectamos que el sistema podría provocar sobre consultas a algunas páginas si no se regula correctamente (Algo así como un ataque DDoS).
 > Impacto: Medio
 
@@ -86,7 +88,7 @@ Descripción y objetivo afectado: El sistema de web scraping permite recopilar l
 
 > Estado del riesgo: Activo y no mitigado.
 
-* Forma de trabajo
+#### 2M. Forma de trabajo
 Descripción y objetivo afectado: La forma de trabajo es por separado, cada miembro se encarga de distintos aspectos de la página, sin embargo, en caso de que alguien tenga cualquier dificultad con poder avanzar en el proyecto los otros no tienen claro cómo ha trabajado esa persona, haciendo más difícil el retomar su trabajo en cuestión, afectando el proyecto de forma general.
 > Impacto: Alto
 
@@ -98,7 +100,7 @@ Descripción y objetivo afectado: La forma de trabajo es por separado, cada miem
 
 ### Baja exposición:
 
-* Cambios de último minuto solicitado por el cliente:
+#### 1B. Cambios de último minuto solicitado por el cliente:
 Descripción y objetivo afectado: El cliente podría solicitar algún cambio profundo con la página en cualquier momento, dependiendo de lo que quiera como fin último del proyecto, por lo que podría cambiar el rumbo del proyecto en mayor o menor medida, sin embargo, debido a la poca comunicación con el mismo, por lo que podría no ocurrir.
 > Impacto: Medio
 
