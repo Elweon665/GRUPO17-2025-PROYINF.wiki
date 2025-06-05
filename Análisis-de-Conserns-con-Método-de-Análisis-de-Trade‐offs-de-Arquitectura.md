@@ -15,8 +15,15 @@ Este _concerns_ muestra que los boletines debe ser de fácil acceso en algún pa
 
 # Impacto de _Concerns_ en la Arquitectura
 
+Los _concerns_ encontrados previamente tienen un impacto en los atributos de calidad y la arquitectura del sistema, se presentan en el mismo orden anterior:
+
+1. Este _concern_ impacta en la **Escalabilidad**, dado que en un futuro cercano, se espera que el sistema pueda tener la capacidad de ingresar cientos de fuentes de información, y que pueda ser procesadas de manera autónoma sin la necesidad de un usuario controlando el proceso.
+Este puede tener efecto en la base de datos elegido, y como los múltiples servicios del sistema acceden a ellos. (NOTA PREGUNTA CRISTOBAL, COMO ESTA DISEÑADO EL ALMACENAMIENTO DE LOS DATOS)
+
+2. Este _concern_ afecta en el **Rendimiento** del sistema, 
+
+3. Este _concern_ es parte la **Usabilidad** del sistema,
 
 # Análisis de Diseño Derivado de los _Concerns_
-
 
 # Identificación de _Trade-offs_ y Riesgos Asociados
