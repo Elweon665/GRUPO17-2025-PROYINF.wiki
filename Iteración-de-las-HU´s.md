@@ -32,5 +32,5 @@ Por otro lado, dado a que se detectó que la API no fue pensada para acotar text
 
 En general y en base a las historias de usuario desarrolladas para los hitos 2 y 3 junto con sus respectivas pruebas podemos decir que se ha hecho un desarrollo consistente y que se acerca a uno de los objetivos principales del proyecto, abordando los puntos principales como el desarrollo del sistema de resúmenes, los fallos y errores a pulir, así como las dificultades en su implementación por lo que ha sido un desafió no menor.
 
-##Evalución de la arquitectura del punto precedente (Trade-off, creo, borrar este título a futuro)
+## Evalución de la arquitectura del punto precedente (Trade-off, creo, borrar este título a futuro)
 
