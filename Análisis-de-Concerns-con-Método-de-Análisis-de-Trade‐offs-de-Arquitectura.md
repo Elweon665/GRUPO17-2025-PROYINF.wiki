@@ -40,4 +40,13 @@ A partir de los tres _concerns_ podemos ver que como la solución tecnológica b
 
 2. Para un mejor rendimiento en la generación de resúmenes está la opción de usar LLM pagadas en nube como la API de chatGPT, los cuales tienen acceso a mucho más poder de computación comparado a usar un modelo local, pero los precios de estos servicios se rigen por la cantidad de tokens utilizados, con la cantidad de data que se desea resumir podría llegar a costos prohibitivos. Bajo esta solución, los riesgo asociados a una LLM siguen, tales como una mala interpretación. También, dado que el servicio está en la nube, estos sistemas externos pueden desconectase o dejar de entregar servicio, obligando a que se tenga que implementar otro servicio diferente.
 
-3. 
+3.
+
+## Evaluación de la arquitectura en base a los trade-off
+
+Evaluación de la primera concern: En base a la arquitectura del proyecto y de lo que implica el trade-off en ese aspecto podemos observar que hasta ahora no sería más que la implementación de un formulario el cual se puede colocar de forma sencilla en una parte de la página, pero por otro lado el sistema de filtro requiere una "vinculación" con el código del webscrapping para su funcionamiento, y hasta ahora el código posee la escalabilidad necesaria para realizar dicho vinculo gracias a las herramientas del framework Django, sin embargo en cuanto a la interoperabilidad podemos observar los problemas que se mencionan endicha sección, pues es evidente que por el momento las manualidades de revisión afectarían a este aspecto y como el propósito es automatizar el proceso hasta donde sea posible podría generar algunas complicaciones en ese sentido.
+
+En cuanto a la segunda concern, la arquitectura actual de la página y el funcionamiento de la generación de resúmenes admite la inclusión de un modelo más avanzado como la API LLM de GPT, y su implementación no sería realmente complicado por la forma en la que la LLM actual fue "instalada" en el back-end de la página, pues la arquitectura del proyecto es flexible por ese lado, no al punto de llegar e "instalar" pero si permite una migración (teórica) hacia al otro sistema, independiente de los costos del mismo (Lo cual es un aspecto aparte a considerar).
+
+Evaluación de la tercera concern:
+ 
