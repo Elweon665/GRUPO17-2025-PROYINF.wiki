@@ -22,7 +22,7 @@ Esto se subdividió en 3 subtareas:
 
 
 ## Evaluación
-Tomando en cuenta las pruebas diseñadas y realizadas para los resúmenes, junto con los resultados obtenidos los cuales se pueden observar aquí: https://github.com/Elweon665/GRUPO17-2025-PROYINF/blob/main/Boletines/tests/resultados/Resumidor/1.1/detalles.md
+Tomando en cuenta las pruebas diseñadas y realizadas para los resúmenes, junto con los resultados obtenidos los cuales se pueden revisar aquí: https://github.com/Elweon665/GRUPO17-2025-PROYINF/blob/main/Boletines/tests/resultados/Resumidor/1.1/detalles.md
 
 Podemos observar que el desarrollo del resumidor ha sido prolijo tomando en cuenta el funcionamiento de las API e IA LLM escogida, en base a los resultados observamos que es capaz de generar resúmenes independientes de la longitud de los textos, junto con la traducción de los textos desde idiomas distintos del español. 
 
