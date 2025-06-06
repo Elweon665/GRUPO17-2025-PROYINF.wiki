@@ -34,5 +34,10 @@ En general y en base a las historias de usuario desarrolladas para los hitos 2 y
 
 Sin mencionar que parte de lo desarrollo ha sido la implementación y estudio de las API mencionadas anteriormente, así como la constante comprobación del funcionamiento del sistema de IA implementado para este proyecto.
 
-## Evaluación de la arquitectura del punto precedente (Trade-off, creo, borrar este título a futuro)
+## Evaluación de la arquitectura en base a los trade-off
 
+Evaluación de la primera concern:
+
+En cuanto a la segunda concern, la arquitectura actual de la página y el funcionamiento de la generación de resúmenes admite la inclusión de un modelo más avanzado como la API LLM de GPT, y su implementación no sería realmente complicado por la forma en la que la LLM actual fue "instalada" en el back-end de la página, pues la arquitectura del proyecto es flexible por ese lado, no al punto de llegar e "instalar" pero si permite una migración (teórica) hacia al otro sistema, independiente de los costos del mismo (Lo cual es un aspecto aparte a considerar).
+
+Evaluación de la tercera concern:
