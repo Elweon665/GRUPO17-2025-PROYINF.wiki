@@ -26,4 +26,12 @@ Esto lleva a buscar una arquitectura que tengan herramientas o que permitan una 
 
 # Análisis de Diseño Derivado de los _Concerns_
 
+A partir de los tres _concerns_ podemos ver que como la solución tecnológica busca encontrar resolver las problemáticas:
+
+1. La solución implementa una librearía de Web-Scraping de acceso público, pudiendo acceder, mediante etiquetas HTML, al contenido de noticias presente en estas. Una vez obtenido la data, son almacenado en la base de datos traído por el Framework. Sin embargo, la solución no muestra forma de un mejor escalamiento, dado que para agregar una nueva fuente, es necesario indicar los sectores de la información para ser extraído, siendo estos cambios realizado en código. Se propone agregar a la implementación alguna manera de realizar el procedimiento de añadir nuevas fuentes por interfaz de usuario, si no también la posibilidad de cargar datos externos mediante archivos estándar como JSON.
+
+2. Dado que este _concern_ va por la generación de boletines, nuestro diseño es usar una API de LLM gratuita, por lo que permite logra automatizar en cierta medida la creación de resúmenes. Sin embargo, este no es el más eficiente ni eficaz, puede producir errores y tarda varios minutos para generar un solo resumen según algunas pruebas. Para el lado de la usabilidad, el diseño permite desplegar en una vista los resúmenes, permitiendo ser editados, descartados o regenerados.
+
+3. En el diseño posee un lugar preparado para desplegar los boletines siguiendo alguna estructura básica de MVC, sin embargo no es suficiente para lograr un alto estándar de usabilidad. Se propone que el diseño aborde más implementaciones no funcionales, como por ejemplo elegir una correcta combinación de colores, imágenes y títulos más grandes para ser mejor identificado, e incluso la posibilidad de presentar un buscador de boletines. Permitiendo que ciertos boletines sean mucho más fáciles de encontrar.
+
 # Identificación de _Trade-offs_ y Riesgos Asociados
