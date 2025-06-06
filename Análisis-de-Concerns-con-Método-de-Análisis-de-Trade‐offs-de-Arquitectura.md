@@ -35,3 +35,9 @@ A partir de los tres _concerns_ podemos ver que como la solución tecnológica b
 3. En el diseño posee un lugar preparado para desplegar los boletines siguiendo alguna estructura básica de MVC, sin embargo no es suficiente para lograr un alto estándar de usabilidad. Se propone que el diseño aborde más implementaciones no funcionales, como por ejemplo elegir una correcta combinación de colores, imágenes y títulos más grandes para ser mejor identificado, e incluso la posibilidad de presentar un buscador de boletines. Permitiendo que ciertos boletines sean mucho más fáciles de encontrar.
 
 # Identificación de _Trade-offs_ y Riesgos Asociados
+
+1. 
+
+2. Para un mejor rendimiento en la generación de resúmenes está la opción de usar LLM pagadas en nube como la API de chatGPT, los cuales tienen acceso a mucho mas poder de computación comparado a usar un modelo local, pero los precios de estos servicios se rigen por la cantidad de tokens utilizados, con la cantidad de data que se desea resumir podría llegar a costos prohibitivos.
+
+3. 
