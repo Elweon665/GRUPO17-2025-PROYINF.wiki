@@ -30,6 +30,8 @@ Sin embargo, las pruebas también delataron fallos a corregir en el sistema, pue
 
 Por otro lado, dado a que se detectó que la API no fue pensada para acotar textos repetidos y que se requiere calidad en los artículos revisados, esto nos dice que es posible que se tenga que crear un sistema de medición de calidad de los mismos en base a la repetición de palabras para no solamente evitar un fallo de la API utilizada, sino también con el fin de usar artículos de calidad para los resúmenes con tal que estos abarquen la información más correcta y precisa posible.
 
+Otro punto que nos dimos cuenta es el chaos visual de la pagina de los resúmenes, el cual afecta a la usabilidad de esta, ya que da lugar a confusión, cosa que hay que mejorar.
+
 En general y en base a las historias de usuario desarrolladas para los hitos 2 y 3 junto con sus respectivas pruebas podemos decir que se ha hecho un desarrollo consistente y que se acerca a uno de los objetivos principales del proyecto, abordando los puntos principales como el desarrollo del sistema de resúmenes, los fallos y errores a pulir, así como las dificultades en su implementación por lo que ha sido un desafió no menor.
 
 Sin mencionar que parte de lo desarrollo ha sido la implementación y estudio de las API mencionadas anteriormente, así como la constante comprobación del funcionamiento del sistema de IA implementado para este proyecto.
