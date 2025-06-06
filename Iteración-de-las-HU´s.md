@@ -1,6 +1,6 @@
 # resúmenes del desarrollo de las HU´s (HU008 y HU010).
 ## Resumen de la desarrollado en las HU mencionadas.
-Si bien en issues se pueden observar los progresos, estos se mostrarán de forma resumida acá para tener una idea general de los realizado, y no tener que ir a issues cada vez que se quiera revisar alguna.
+Si bien en issues se pueden observar los progresos, estos se mostrarán de forma resumida acá para tener una idea general de los realizado, y no tener que ir a issues cada vez que se quiera revisar alguna de las HU.
 
 Para la HU008: "Como miembro de la unidad de ejecutivos de la innovación UDP, quiero obtener los resúmenes recientes de los boletines para poder realizar una revisión de los mismos."
 
