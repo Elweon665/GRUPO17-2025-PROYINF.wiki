@@ -1,0 +1,9 @@
+# Hito 4
+- Se ha movido de urls.py de HomePage la url asociada al template de visualización de artículos Articulos.html a la app ArticleInserter
+- Se ha movido el template Articulos.html desde HomePage hasta ArticleInserter
+- Se ha movido de views.py de HomePage la función ArticuloView a la app ArticleInserter
+- Se ha modificado la página 'articles/' quitando de aquí la sección de insertar artículos de forma manual y se ha añadido en cambio un botón con el cual es posible acceder a la nueva url 'articles/insert/' la cual permite utilizar la funcionalidad anterior
+- Se ha añadido en urls.py de ArticleInserter la url 'insert/' para manejar la zona en la que se ingresan artículos de forma manual
+- Se ha creado el template edit_article.html que posee el contenido de la nueva url 'articles/insert/'
+
+ 
