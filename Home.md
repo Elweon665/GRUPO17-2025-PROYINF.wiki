@@ -4,6 +4,8 @@ Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 / Ingenie
 
 ¿A qué sección de esta wiki deseas acceder?
 
+### [Revisar Issues cerradas](https://github.com/Elweon665/GRUPO17-2025-PROYINF/issues?q=is%3Aissue%20state%3Aclosed)
+
 ### [Objetivos y criterios de éxito](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito)
 
 ### [Actores relevantes y Diagrama de contexto](https://github.com/Elweon665/GRUPOLosSacosDel7-2024-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
