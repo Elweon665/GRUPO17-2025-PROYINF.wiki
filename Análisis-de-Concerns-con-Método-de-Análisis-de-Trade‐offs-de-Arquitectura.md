@@ -40,7 +40,7 @@ A partir de los tres _concerns_ podemos ver que como la solución tecnológica b
 
 2. Para un mejor rendimiento en la generación de resúmenes está la opción de usar LLM pagadas en nube como la API de chatGPT, los cuales tienen acceso a mucho más poder de computación comparado a usar un modelo local, pero los precios de estos servicios se rigen por la cantidad de tokens utilizados, con la cantidad de data que se desea resumir podría llegar a costos prohibitivos, también, dado que el servicio está en la nube, estos sistemas externos pueden desconectase o dejar de entregar servicio, obligando a que se tenga que implementar otro servicio diferente. Aunque bajo la solución implementada, los riesgos asociados a una LLM siguen, tales como una mala interpretación.
 
-3.
+3. Lograr mejorar la usabilidad en el despliegue de los boletines, significa realizar mas implementaciones no funcionales, como sería cambios de colores, traducción, imágenes, text-to-speach, ect. Sin embargo, eso llevaría a necesitar enviar más datos desde el servidor al momento de cargar la página, y con ello aumentar los tiempos de carga a los usuarios finales. Los riesgos de este trade-off sin embargo son menores, como por ejemplo, es posible que a un gran volumen se usuarios conectados a la vez, el servidor lleve una mayor carga, afectando el rendimiento general, pero dado por el contexto se cree que es muy poco probable que pase la situación.
 
 ## Evaluación de la arquitectura en base a los trade-off
 
