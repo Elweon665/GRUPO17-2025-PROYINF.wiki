@@ -37,3 +37,10 @@ En general y en base a las historias de usuario desarrolladas para los hitos 2 y
 Sin mencionar que parte de lo desarrollo ha sido la implementación y estudio de las API mencionadas anteriormente, así como la constante comprobación del funcionamiento del sistema de IA implementado para este proyecto.
 
 
+## Rationale
+
+### Hito 4
+- Se ha cambiado la forma en la que se organiza la sección de administración de artículos, de modo que ahora la app/microservicio raíz Boletines sea la única que maneje las "columnas" de las url de los demás microservicios. Esto se realiza con el fin de establecer un estándar para la forma en la que se construyan las nuevas secciones de la página de forma intuitiva y fácil de expandir, por ejemplo, se establece en Boletines la url 'articles/' para la app ArticleInserter, mientras que en ArticleInserter tiene urls '', 'insert/' y 'editar/<int:pk>/', lo que significa que en la página habrán urls 'articles/', 'articles/insert/' y 'articles/editar/<int:pk>/' (donde <int:pk> corresponde al ID del artículo que se está modificando), todas manejadas por el microservicio ArticleInserter.
+
+- Se ha reasignado la funcionalidad de manejar la página para mostrar y dar la opción de mostrar los artículos a la app ArticleInserter habiendo sido originalmente asignada a HomePage, siendo que con la nueva estructura de las url ya no hace sentido dejar que este se encargue de los encabezados principales. 
+
