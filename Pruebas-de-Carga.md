@@ -16,10 +16,10 @@ Las tres pruebas de cargas fueron creadas para medir el tiempo de respuesta de m
 # Resultados
 
 ### Prueba 1
-![](loadtest/Response Times/Response Time Test 1.png)
+![](https://github.com/Elweon665/GRUPO17-2025-PROYINF/blob/main/loadtest/Response%20Times/Response%20Time%20Test%201.png)
 
 ### Prueba 2
-![](loadtest/Response Times/Response Time Test 2.png)
+![](https://github.com/Elweon665/GRUPO17-2025-PROYINF/blob/main/loadtest/Response%20Times/Response%20Time%20Test%202.png)
 
 ### Prueba 3
-![](loadtest/Response Times/Response Time Test 3.png)
+![](https://github.com/Elweon665/GRUPO17-2025-PROYINF/blob/main/loadtest/Response%20Times/Response%20Time%20Test%203.png)
