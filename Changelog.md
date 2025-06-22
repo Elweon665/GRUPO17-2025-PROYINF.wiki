@@ -7,5 +7,6 @@
 - Se ha creado el template edit_article.html que posee el contenido de la nueva url 'articles/insert/'
 
 # Hito 5
+- Se ha creado la carpeta 'inspections/hito5' que incluye las fotos y resultado de la inspección de código.
 - Se ha agregado una carpeta 'loadtest' que incluye las pruebas de cargas y los gráficos resultantes.
 - Se ha creado una página en la Wiki sobre las pruebas de cargas.
