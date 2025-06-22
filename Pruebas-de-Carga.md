@@ -23,3 +23,7 @@ Las tres pruebas de cargas fueron creadas para medir el tiempo de respuesta de m
 
 ### Prueba 3
 ![](https://github.com/Elweon665/GRUPO17-2025-PROYINF/blob/main/loadtest/Response%20Times/Response%20Time%20Test%203.png)
+
+_Las imágenes están guardadas en la carpeta loadtest/Response Times/ para mejor resolución._
+
+# Análisis de Resultados
