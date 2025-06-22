@@ -28,6 +28,6 @@ Esta es la Wiki del proyecto de Análisis y Diseño de Software 2024-2 / Ingenie
 
 ## Hito 5
 
-
+### [Pruebas de Carga JMeter](https://github.com/Elweon665/GRUPO17-2025-PROYINF/wiki/Pruebas-de-Carga)
 
 ### [Changelog](https://github.com/Elweon665/GRUPO17-2025-PROYINF/wiki/Changelog)
