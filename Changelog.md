@@ -6,4 +6,6 @@
 - Se ha añadido en urls.py de ArticleInserter la url 'insert/' para manejar la zona en la que se ingresan artículos de forma manual
 - Se ha creado el template edit_article.html que posee el contenido de la nueva url 'articles/insert/'
 
- 
+# Hito 5
+- Se ha agregado una carpeta 'loadtest' que incluye las pruebas de cargas y los gráficos resultantes.
+- Se ha creado una página en la Wiki sobre las pruebas de cargas.
