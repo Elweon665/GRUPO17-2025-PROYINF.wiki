@@ -12,3 +12,8 @@
 - Se ha creado una página en la Wiki sobre las pruebas de cargas.
 - Se ha agregado una nueva tabla de escala de Stoy Points en la wiki. [Aquí!](https://github.com/Elweon665/GRUPO17-2025-PROYINF/wiki/Escala-Story-Points)
 - Algunas Tag correspondiente a las HU abiertas han cambiado.
+
+### Cambios asociado a corrección de quality
+- Se ocultó la llave secreta para la ejecución del servidor, solucionando un problema de seguridad. [(Detalle)](https://github.com/Elweon665/GRUPO17-2025-PROYINF/commit/1220e3de0d974259de004dd4b229a93586eb2818)
+- Se realizaron arreglos en las funciones del servicio de ArticleInserter, mejorando la mantenibilidad del código. [(Detalle)](https://github.com/Elweon665/GRUPO17-2025-PROYINF/commit/74a3d8be2a979824c1515c03ef1af091db2f946a)
+
