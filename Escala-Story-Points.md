@@ -9,4 +9,6 @@ Se ha realizado una sesión de Planning Póker en [esta](https://planningpokeron
 # Escala Planing Pocket (Versión Hito 5)
 Se ha decido crear una nueva escala para estimar nuevamente el valor de las historias de usuarios restantes:
 
-![image](https://github.com/user-attachments/assets/7fc9a94b-ae0b-4df2-92ea-92f5a3b911c7)
+![image](https://github.com/user-attachments/assets/ffcb404f-22fa-479d-815f-744301ec4394)
+
+Se realizaron las estimaciones con el equipo, cambiando los valores de las HU restantes.
