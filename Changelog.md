@@ -10,3 +10,5 @@
 - Se ha creado la carpeta 'inspections/hito5' que incluye las fotos y resultado de la inspección de código.
 - Se ha agregado una carpeta 'loadtest' que incluye las pruebas de cargas y los gráficos resultantes.
 - Se ha creado una página en la Wiki sobre las pruebas de cargas.
+- Se ha agregado una nueva tabla de escala de Stoy Points en la wiki. [Here!](https://github.com/Elweon665/GRUPO17-2025-PROYINF/wiki/Escala-Story-Points)
+- Algunas Tag correspondiente a las HU abiertas han cambiado.
