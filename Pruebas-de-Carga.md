@@ -1,5 +1,5 @@
 # Metodología
-Se diseñaron tres pruebas de carga usando Apache JMeter 5.6.3. Cada prueba se realizaron de manera cliente-servidor local, usando el siguiente Hardware:
+Se diseñaron tres pruebas de carga usando Apache JMeter 5.6.3. Cada prueba se realizó de manera cliente-servidor local, usando el siguiente Hardware:
 * CPU: AMD Ryzen 5700G 4.650MHz 8c/16t
 * RAM: 2x8GB DDR4 3600 MT/s
 * GPU: AMD Radeon RX7900 GRE 16BG
