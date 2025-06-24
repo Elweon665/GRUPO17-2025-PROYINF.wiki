@@ -18,4 +18,5 @@ El servicio de Sonarqube identificó dos **quality issues**, ver en [Inspections
 - Se ocultó la llave secreta para la ejecución del servidor, solucionando un problema de seguridad. [(Detalle)](https://github.com/Elweon665/GRUPO17-2025-PROYINF/commit/1220e3de0d974259de004dd4b229a93586eb2818)
 - Se realizaron arreglos en las funciones del servicio de ArticleInserter, mejorando la mantenibilidad del código. [(Detalle)](https://github.com/Elweon665/GRUPO17-2025-PROYINF/commit/74a3d8be2a979824c1515c03ef1af091db2f946a)
 Tiempo Empleado: 50 minutos a 1 hora con 30 minutos.
+- Se publicó un versionamiento de las _fixes_ identificados por el inspector de calidad.
 
